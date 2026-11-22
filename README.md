@@ -1,16 +1,23 @@
-# Hi, I'm Joan 👋
+<img src="assets/orocovis-banner.jpg" alt="Illustration of misty mountain ridges in Puerto Rico’s central highlands at dusk" width="1200" height="400">
 
-From Orocovis, Puerto Rico 🇵🇷. I tinker with code in my free time, mostly Python.
+<h1 align="center">Hi, I’m Joan 👋</h1>
+<p align="center"><strong>Orocovis, Puerto Rico 🇵🇷</strong><br>
+I tinker with code in my free time, mostly in Python. I’m especially interested in macOS, AI tools, and automation.</p>
 
-## What I'm into
-- 🚴 Gravel and indoor cycling (Zwift, power-based training)
-- 🎮 Wuthering Waves
-- 🎧 Audio gear and 📱 phones
-- 🤖 AI tools and automation
+## Featured projects
 
-## Projects
-- [ok-wuthering-waves-macos-port](https://github.com/joanphoenix/ok-wuthering-waves-macos-port): a macOS port of the ok-wuthering-waves automation tool (Python)
-- [college](https://github.com/joanphoenix/college): coursework from college (Python)
+### [Wuthering Waves macOS port](https://github.com/joanphoenix/ok-wuthering-waves-macos-port)
 
-## Tech
-Python · macOS · Git
+An Apple Silicon port of the Python automation tool `ok-wuthering-waves`. The port adapts screen capture, input, and game detection for macOS. [Setup guide](https://github.com/joanphoenix/ok-wuthering-waves-macos-port#quick-start)
+
+### [College coursework](https://github.com/joanphoenix/college)
+
+Python assignments and projects from college.
+
+## Outside of code
+
+🚴 Gravel rides and power-based indoor training on Zwift  
+🎮 Wuthering Waves  
+🎧 Audio gear and phones
+
+**Tools I use** · Python · macOS · Git
